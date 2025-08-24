@@ -1,0 +1,61 @@
+{
+  "name": "Headshot Maker: AI Photo",
+  "short_name": "Headshot Maker",
+  "description": "Transform your selfies into professional headshots with AI-powered technology. Perfect for LinkedIn, CVs, and professional profiles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#251A68",
+  "theme_color": "#251A68",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["photo", "productivity", "business"],
+  "icons": [
+    {
+      "src": "headshot-maker-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "headshot-maker-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "headshot-maker-logo.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Headshot Maker Landing Page"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://headshotmaker.app/"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/us/app/headshot-maker-ai-photo/id6747951612"
+    }
+  ],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Download App",
+      "short_name": "Download",
+      "description": "Download Headshot Maker from App Store",
+      "url": "https://apps.apple.com/us/app/headshot-maker-ai-photo/id6747951612",
+      "icons": [
+        {
+          "src": "headshot-maker-logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
