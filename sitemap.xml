@@ -1,21 +1,1133 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://headshotmaker.app/</loc>
-    <lastmod>2025-01-07</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-11</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshot-cropper/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-cropper/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/foto-zuschneiden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/recortar-foto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/recadrer-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-cropper/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/foto-zuschneiden/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-cropper/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/foto-zuschneiden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/recortar-foto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/recadrer-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-cropper/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/recortar-foto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-cropper/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/foto-zuschneiden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/recortar-foto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/recadrer-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-cropper/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/recadrer-photo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-cropper/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/foto-zuschneiden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/recortar-foto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/recadrer-photo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-cropper/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshot-checklist/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/bewerbungsfoto-check/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/test-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/test-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-checklist/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/bewerbungsfoto-check/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/bewerbungsfoto-check/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/test-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/test-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-checklist/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/test-foto-profesional/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/bewerbungsfoto-check/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/test-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/test-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-checklist/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/test-photo-pro/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshot-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/bewerbungsfoto-check/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/test-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/test-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshot-checklist/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/backgrounds/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/hintergruende/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/fondos/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/fonds/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/linkedin-profile-picture/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/linkedin-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/resume-photo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/resume-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-para-cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-cv-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/resume-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/corporate-team-headshots/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/mitarbeiterfotos-teamseite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/fotos-corporativas-equipo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-equipe-entreprise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/real-estate-agent-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-immobilienmakler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-agente-inmobiliario/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-agent-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/doctor-nurse-headshots/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-arzt-praxis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-medicos-sanitarios/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-professionnelle-medecin-sante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/dating-profile-picture/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/dating-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-apps-de-citas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-site-rencontre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/business-card-photo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-visitenkarte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-tarjeta-de-visita/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-carte-de-visite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/zoom-teams-profile-picture/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-zoom-teams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/student-graduate-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto-studenten-azubis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-estudiantes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-etudiant-premier-emploi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/freelancer-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-freelancer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/headshots/speaker-author-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/autorenfoto-speaker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-ponente-autor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-conferencier-auteur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/backgrounds/white-background-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/bewerbungsfoto-weisser-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-blanco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-blanc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/backgrounds/black-background-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/schwarzer-hintergrund-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-negro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-noir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/backgrounds/grey-background-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/grauer-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-gris-neutro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-gris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/backgrounds/office-background-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/buero-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-oficina/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-bureau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/what-to-wear-for-headshots/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/was-anziehen-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/que-ponerse-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/comment-s-habiller-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/selfie-for-ai-headshot/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/selfie-fuer-ki-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/como-hacer-selfie-foto-ia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/selfie-pour-photo-pro-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/headshot-lighting/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/licht-fuer-portraetfotos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/iluminacion-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/lumiere-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/headshot-poses-expressions/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/posen-gesichtsausdruck/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/poses-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/poses-expressions-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/ai-headshot-vs-photographer/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/ki-bewerbungsfoto-oder-fotograf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-ia-vs-fotografo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-ia-ou-photographe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/cv-photo-by-country/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/bewerbungsfoto-im-ausland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-en-el-cv-por-pais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-selon-pays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/guides/headshot-vs-portrait/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/headshot-oder-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/diferencia-foto-profesional-retrato/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-professionnelle-ou-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/linkedin-profilbild/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/linkedin-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/bewerbungsfoto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/resume-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-para-cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-cv-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/resume-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/mitarbeiterfotos-teamseite/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/mitarbeiterfotos-teamseite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/fotos-corporativas-equipo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-equipe-entreprise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/foto-immobilienmakler/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-immobilienmakler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-agente-inmobiliario/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-agent-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/foto-arzt-praxis/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-arzt-praxis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-medicos-sanitarios/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-professionnelle-medecin-sante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/dating-profilbild/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/dating-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-apps-de-citas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-site-rencontre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/foto-visitenkarte/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-visitenkarte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-tarjeta-de-visita/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-carte-de-visite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/profilbild-teams-zoom/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-zoom-teams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/bewerbungsfoto-studenten-azubis/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto-studenten-azubis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-estudiantes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-etudiant-premier-emploi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/profilbild-freelancer/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-freelancer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/anwendungen/autorenfoto-speaker/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/autorenfoto-speaker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-ponente-autor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-conferencier-auteur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/hintergruende/bewerbungsfoto-weisser-hintergrund/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/bewerbungsfoto-weisser-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-blanco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-blanc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/hintergruende/schwarzer-hintergrund-portraet/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/schwarzer-hintergrund-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-negro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-noir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/hintergruende/grauer-hintergrund/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/grauer-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-gris-neutro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-gris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/hintergruende/buero-hintergrund/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/buero-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-oficina/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-bureau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/was-anziehen-bewerbungsfoto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/was-anziehen-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/que-ponerse-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/comment-s-habiller-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/selfie-fuer-ki-bewerbungsfoto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/selfie-fuer-ki-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/como-hacer-selfie-foto-ia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/selfie-pour-photo-pro-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/licht-fuer-portraetfotos/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/licht-fuer-portraetfotos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/iluminacion-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/lumiere-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/posen-gesichtsausdruck/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/posen-gesichtsausdruck/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/poses-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/poses-expressions-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/ki-bewerbungsfoto-oder-fotograf/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/ki-bewerbungsfoto-oder-fotograf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-ia-vs-fotografo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-ia-ou-photographe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/bewerbungsfoto-im-ausland/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/bewerbungsfoto-im-ausland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-en-el-cv-por-pais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-selon-pays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/de/ratgeber/headshot-oder-portraet/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/headshot-oder-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/diferencia-foto-profesional-retrato/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-professionnelle-ou-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-perfil-linkedin/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/linkedin-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-para-cv/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/resume-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-para-cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-cv-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/resume-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/fotos-corporativas-equipo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/mitarbeiterfotos-teamseite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/fotos-corporativas-equipo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-equipe-entreprise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-agente-inmobiliario/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-immobilienmakler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-agente-inmobiliario/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-agent-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-profesional-medicos-sanitarios/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-arzt-praxis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-medicos-sanitarios/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-professionnelle-medecin-sante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-perfil-apps-de-citas/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/dating-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-apps-de-citas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-site-rencontre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-tarjeta-de-visita/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-visitenkarte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-tarjeta-de-visita/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-carte-de-visite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-perfil-zoom-teams/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-zoom-teams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-profesional-estudiantes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto-studenten-azubis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-estudiantes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-etudiant-premier-emploi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-freelance-portfolio/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-freelancer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/usos/foto-ponente-autor/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/autorenfoto-speaker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-ponente-autor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-conferencier-auteur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/fondos/foto-fondo-blanco/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/bewerbungsfoto-weisser-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-blanco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-blanc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/fondos/foto-fondo-negro/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/schwarzer-hintergrund-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-negro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-noir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/fondos/foto-fondo-gris-neutro/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/grauer-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-gris-neutro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-gris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/fondos/foto-fondo-oficina/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/buero-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-oficina/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-bureau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/que-ponerse-foto-profesional/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/was-anziehen-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/que-ponerse-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/comment-s-habiller-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/como-hacer-selfie-foto-ia/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/selfie-fuer-ki-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/como-hacer-selfie-foto-ia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/selfie-pour-photo-pro-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/iluminacion-foto-profesional/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/licht-fuer-portraetfotos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/iluminacion-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/lumiere-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/poses-foto-profesional/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/posen-gesichtsausdruck/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/poses-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/poses-expressions-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/foto-ia-vs-fotografo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/ki-bewerbungsfoto-oder-fotograf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-ia-vs-fotografo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-ia-ou-photographe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/foto-en-el-cv-por-pais/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/bewerbungsfoto-im-ausland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-en-el-cv-por-pais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-selon-pays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/es/guias/diferencia-foto-profesional-retrato/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/headshot-oder-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/diferencia-foto-profesional-retrato/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-professionnelle-ou-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-profil-linkedin/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/linkedin-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-linkedin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/linkedin-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-cv-professionnelle/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/resume-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-para-cv/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-cv-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/resume-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-equipe-entreprise/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/mitarbeiterfotos-teamseite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/fotos-corporativas-equipo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-equipe-entreprise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/corporate-team-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-agent-immobilier/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-immobilienmakler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-agente-inmobiliario/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-agent-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/real-estate-agent-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-professionnelle-medecin-sante/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-arzt-praxis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-medicos-sanitarios/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-professionnelle-medecin-sante/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/doctor-nurse-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-profil-site-rencontre/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/dating-profilbild/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-apps-de-citas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-site-rencontre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/dating-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-carte-de-visite/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/foto-visitenkarte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-tarjeta-de-visita/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-carte-de-visite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/business-card-photo/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-profil-teams-zoom/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-perfil-zoom-teams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-profil-teams-zoom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/zoom-teams-profile-picture/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-etudiant-premier-emploi/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/bewerbungsfoto-studenten-azubis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-profesional-estudiantes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-etudiant-premier-emploi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/student-graduate-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-freelance-portfolio/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/profilbild-freelancer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-freelance-portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/freelancer-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/usages/photo-conferencier-auteur/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/anwendungen/autorenfoto-speaker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/usos/foto-ponente-autor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/usages/photo-conferencier-auteur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/headshots/speaker-author-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-blanc/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/bewerbungsfoto-weisser-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-blanco/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-blanc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/white-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-noir/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/schwarzer-hintergrund-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-negro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-noir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/black-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-gris/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/grauer-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-gris-neutro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-gris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/grey-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-bureau/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/hintergruende/buero-hintergrund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/fondos/foto-fondo-oficina/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/fonds/photo-professionnelle-fond-bureau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/backgrounds/office-background-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/comment-s-habiller-photo-professionnelle/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/was-anziehen-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/que-ponerse-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/comment-s-habiller-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/what-to-wear-for-headshots/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/selfie-pour-photo-pro-ia/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/selfie-fuer-ki-bewerbungsfoto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/como-hacer-selfie-foto-ia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/selfie-pour-photo-pro-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/selfie-for-ai-headshot/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/lumiere-photo-professionnelle/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/licht-fuer-portraetfotos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/iluminacion-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/lumiere-photo-professionnelle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-lighting/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/poses-expressions-photo-pro/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/posen-gesichtsausdruck/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/poses-foto-profesional/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/poses-expressions-photo-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-poses-expressions/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/photo-cv-ia-ou-photographe/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/ki-bewerbungsfoto-oder-fotograf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-ia-vs-fotografo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-ia-ou-photographe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/ai-headshot-vs-photographer/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/photo-cv-selon-pays/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/bewerbungsfoto-im-ausland/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/foto-en-el-cv-por-pais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-cv-selon-pays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/cv-photo-by-country/"/>
+  </url>
+  <url>
+    <loc>https://headshotmaker.app/fr/guides/photo-professionnelle-ou-portrait/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://headshotmaker.app/de/ratgeber/headshot-oder-portraet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://headshotmaker.app/es/guias/diferencia-foto-profesional-retrato/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://headshotmaker.app/fr/guides/photo-professionnelle-ou-portrait/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://headshotmaker.app/guides/headshot-vs-portrait/"/>
   </url>
   <url>
     <loc>https://headshotmaker.app/privacy-policy.html</loc>
-    <lastmod>2025-01-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.2</priority>
   </url>
   <url>
     <loc>https://headshotmaker.app/terms-of-use.html</loc>
-    <lastmod>2025-01-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.2</priority>
   </url>
 </urlset>
