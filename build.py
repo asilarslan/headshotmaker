@@ -29,7 +29,7 @@ BRAND = "Headshot Maker"
 MIN_RATINGS = 10
 INDEXNOW_KEY = "8d2f6b1a9e4c7d3b5a0f2e8c6d1b9a47"
 TODAY = datetime.date.today().isoformat()
-LANGS = ["en", "de", "es", "fr"]
+LANGS = ["en", "de", "es", "fr", "tr", "pt", "it", "ja"]
 esc = html.escape
 
 

@@ -28,7 +28,17 @@ dict(key="linkedin", kind="use", lang="de", path="/de/anwendungen/linkedin-profi
 <h2>LinkedIn und XING: ein Foto für beide?</h2>
 <p>Ja, das ist sogar sinnvoll. Wer dich auf beiden Plattformen findet, erkennt dich sofort. Beide zeigen das Bild quadratisch bzw. rund an. Auch im Bewerbermanagement-System eines Arbeitgebers taucht oft dein LinkedIn-Foto auf, wenn du dich darüber bewirbst.</p>
 <h2>Kein passendes Foto zur Hand?</h2>
-<p>Viele haben nur Urlaubsbilder oder alte Firmenfotos. Mit Headshot Maker machst du aus einem gut beleuchteten Selfie ein Porträt im Studio-Look mit weißem, schwarzem, neutralem oder Büro-Hintergrund. Achte darauf, dass das Ergebnis dir wirklich ähnlich sieht – das ist auf einem Netzwerk, auf dem man sich später persönlich begegnet, das Wichtigste.</p>""",
+<p>Viele haben nur Urlaubsbilder oder alte Firmenfotos. Mit Headshot Maker machst du aus einem gut beleuchteten Selfie ein Porträt im Studio-Look mit weißem, schwarzem, neutralem oder Büro-Hintergrund. Achte darauf, dass das Ergebnis dir wirklich ähnlich sieht – das ist auf einem Netzwerk, auf dem man sich später persönlich begegnet, das Wichtigste.</p>
+<h2>Häufige Fehler beim LinkedIn-Foto</h2>
+<ul>
+<li><b>Ausgeschnittenes Gruppenfoto:</b> Eine fremde Schulter am Bildrand oder ein halber Kopf verraten die Herkunft sofort.</li>
+<li><b>Hochzeits- oder Partyfoto:</b> Du siehst vielleicht toll aus, aber der Kontext passt nicht zu einem Berufsnetzwerk.</li>
+<li><b>Zu dunkel:</b> Abends unter der Deckenlampe entstehen Schatten unter den Augen, die im kleinen Kreis wie Müdigkeit wirken.</li>
+<li><b>Logo statt Gesicht:</b> Für Unternehmensseiten richtig, für persönliche Profile nicht. Menschen vernetzen sich mit Menschen.</li>
+<li><b>Starke Filter:</b> Weichgezeichnete Haut und gesättigte Farben wirken schnell unseriös.</li>
+</ul>
+<h2>Kurz vor dem Hochladen</h2>
+<p>Schau dir dein Foto einmal in der Größe eines Daumennagels an, zum Beispiel indem du es auf dem Handy stark verkleinerst. Erkennst du dein Gesicht noch klar, stimmt der Ausschnitt. Prüf dann, wie es neben deinem Namen und deiner Überschrift wirkt – passt der Eindruck zu der Rolle, für die du gefunden werden willst?</p>""",
      faq=[("Welche Größe sollte ein LinkedIn-Profilbild haben?", "LinkedIn nutzt ein quadratisches Bild, das als Kreis angezeigt wird. Mit mindestens 400×400 Pixeln bist du auf der sicheren Seite; größer schadet nicht."),
           ("Soll ich auf meinem LinkedIn-Foto lächeln?", "In den meisten Branchen ja. Ein leichtes, natürliches Lächeln wirkt zugänglich, ohne unseriös zu sein."),
           ("Darf ich ein KI-Foto als LinkedIn-Profilbild verwenden?", "Ja, solange es dich realistisch und erkennbar zeigt. Wähle ein Ergebnis, das deinem heutigen Aussehen entspricht."),
@@ -63,7 +73,11 @@ dict(key="resume-cv", kind="use", lang="de", path="/de/anwendungen/bewerbungsfot
 <li>Fotos, die älter als zwei, drei Jahre sind</li>
 </ul>
 <h2>KI-Bewerbungsfoto als Alternative</h2>
-<p>Ein Termin beim Fotografen ist nicht immer drin, besonders wenn du kurzfristig eine Bewerbung abschicken willst. Mit Headshot Maker lädst du ein Selfie hoch und bekommst ein Porträt im Studio-Look mit Business-Kleidung. Prüf das Ergebnis kritisch: Es muss dich so zeigen, wie du beim Vorstellungsgespräch aussiehst. Für Reisepass, Personalausweis oder Visum ist ein KI-Foto übrigens nicht zulässig – dafür brauchst du ein biometrisches Passbild.</p>""",
+<p>Ein Termin beim Fotografen ist nicht immer drin, besonders wenn du kurzfristig eine Bewerbung abschicken willst. Mit Headshot Maker lädst du ein Selfie hoch und bekommst ein Porträt im Studio-Look mit Business-Kleidung. Prüf das Ergebnis kritisch: Es muss dich so zeigen, wie du beim Vorstellungsgespräch aussiehst. Für Reisepass, Personalausweis oder Visum ist ein KI-Foto übrigens nicht zulässig – dafür brauchst du ein biometrisches Passbild.</p>
+<h2>Technische Details für die PDF-Bewerbung</h2>
+<p>Die meisten Bewerbungen gehen heute als PDF raus. Füge das Foto in ausreichender Auflösung ein, damit es auch beim Ausdrucken scharf bleibt, aber achte darauf, dass die Gesamtdatei nicht unnötig groß wird – viele Portale begrenzen die Dateigröße. Benenne die Bilddatei sinnvoll, etwa mit deinem Namen, falls du sie separat hochladen musst. Und verwende dasselbe Foto im Lebenslauf und im Bewerberportal, damit dein Auftritt stimmig ist.</p>
+<h2>Ein Foto für mehrere Bewerbungen?</h2>
+<p>Ja, solange es aktuell ist. Wenn du dich parallel in sehr unterschiedlichen Branchen bewirbst, etwa bei einer Bank und in einer Agentur, kann eine zweite Variante mit anderem Hintergrund sinnvoll sein. Das Gesicht und der Ausdruck sollten aber gleich bleiben – Personaler vergleichen später gern mit deinem LinkedIn- oder XING-Profil.</p>""",
      faq=[("Muss ein Bewerbungsfoto in Deutschland sein?", "Nein. Nach dem AGG darf ein Arbeitgeber kein Foto verlangen. Üblich ist es aber weiterhin, und ein gutes Foto kann einen positiven Eindruck machen."),
           ("Wo kommt das Bewerbungsfoto hin?", "Klassisch rechts oben in den Lebenslauf oder auf das Deckblatt, falls du eins verwendest – aber nicht an beiden Stellen."),
           ("Welches Format hat ein Bewerbungsfoto?", "Meist ein Hochformat im Verhältnis 3:4 mit Kopf und Schultern. Das Passbild-Format ist dafür meist zu klein."),
@@ -101,7 +115,11 @@ dict(key="corporate-team", kind="use", lang="de", path="/de/anwendungen/mitarbei
 <h2>Rechtliches nicht vergessen</h2>
 <p>Mitarbeiterfotos auf der Website brauchen in der Regel die Einwilligung der abgebildeten Person. Klärt das schriftlich und regelt auch, was passiert, wenn jemand das Unternehmen verlässt. Im Zweifel hilft die Datenschutzbeauftragte bzw. der Datenschutzbeauftragte weiter.</p>
 <h2>Pflege statt einmaliger Aktion</h2>
-<p>Plant eine feste Routine, etwa einmal im Jahr: Wer hat sich stark verändert, wer fehlt noch, welche Fotos sind veraltet? Ein einheitliches Bild bleibt nur einheitlich, wenn jemand darauf achtet.</p>""",
+<p>Plant eine feste Routine, etwa einmal im Jahr: Wer hat sich stark verändert, wer fehlt noch, welche Fotos sind veraltet? Ein einheitliches Bild bleibt nur einheitlich, wenn jemand darauf achtet.</p>
+<h2>Technik für Website und Intranet</h2>
+<p>Legt nicht nur den Look fest, sondern auch die Dateien: ein festes Seitenverhältnis, eine Mindestgröße in Pixeln und ein Dateiformat. Benennt die Dateien einheitlich, zum Beispiel nach Vor- und Nachname, damit das Content-Management übersichtlich bleibt. Bewahrt eine hochaufgelöste Version für Druck und Presse auf und exportiert daraus kleinere Versionen für Web und Chat-Tools.</p>
+<h2>Wer kümmert sich?</h2>
+<p>Einheitliche Fotos entstehen nur, wenn eine Person oder ein Team zuständig ist – oft Marketing, HR oder Kommunikation. Diese Stelle verschickt den Bildleitfaden an neue Mitarbeitende, prüft eingereichte Fotos und tauscht veraltete Bilder aus. Ein kurzer Punkt auf der Onboarding-Checkliste („Profilfoto nach Leitfaden einreichen“) reicht oft schon, damit die Teamseite dauerhaft stimmig bleibt.</p>""",
      faq=[("Wie bekommen wir einheitliche Teamfotos ohne gemeinsamen Termin?", "Mit klaren Vorgaben zu Hintergrund, Ausschnitt, Format und Kleidung. Selfies können mit einer KI-App auf denselben Hintergrund gebracht werden."),
           ("Welcher Hintergrund eignet sich für Mitarbeiterfotos?", "Weiß oder neutrales Grau sind am vielseitigsten. Wichtiger als die Farbe ist, dass alle denselben nutzen."),
           ("Brauchen wir eine Einwilligung für Mitarbeiterfotos?", "In der Regel ja. Holt die Einwilligung schriftlich ein und regelt, was beim Austritt mit dem Foto geschieht.")],
@@ -137,7 +155,11 @@ dict(key="real-estate", kind="use", lang="de", path="/de/anwendungen/foto-immobi
 <h2>Schnell zu einem neuen Foto</h2>
 <p>Gerade für Einsteiger oder nach einem Bürowechsel muss es oft schnell gehen. Headshot Maker erstellt aus einem Selfie ein Porträt im Studio-Look, zum Beispiel mit Office-Hintergrund. Für sehr große Drucke wie Bannerwerbung lohnt sich trotzdem ein Blick auf die Bildqualität – prüfe das Ergebnis in der finalen Größe, bevor du es in den Druck gibst.</p>
 <h2>Kleine Details mit großer Wirkung</h2>
-<p>Tausch dein Foto aus, wenn sich Frisur oder Brille deutlich ändern. Nutze überall dasselbe Bild, damit Menschen dich über Kanäle hinweg wiedererkennen. Und vermeide Fotos vor fremden Immobilien – das wirft unnötige Fragen auf.</p>""",
+<p>Tausch dein Foto aus, wenn sich Frisur oder Brille deutlich ändern. Nutze überall dasselbe Bild, damit Menschen dich über Kanäle hinweg wiedererkennen. Und vermeide Fotos vor fremden Immobilien – das wirft unnötige Fragen auf.</p>
+<h2>Foto und Markenauftritt verbinden</h2>
+<p>Viele Maklerbüros arbeiten mit festen Markenfarben auf Schildern, Exposés und Website. Ein Porträt, dessen Hintergrund mit diesen Farben harmoniert, lässt alle Materialien professioneller wirken. Ein neutraler oder weißer Hintergrund ist dabei am flexibelsten, weil er sich auf jede Farbfläche setzen lässt. Achte außerdem darauf, dass dein Foto auf dunklen und hellen Layouts gleichermaßen funktioniert, denn Verkaufsschilder und Exposés sind oft sehr unterschiedlich gestaltet.</p>
+<h2>Bewertungen und Profile aktuell halten</h2>
+<p>In Portalprofilen und im Google-Unternehmensprofil erscheint dein Foto neben Bewertungen und Anfragen. Ein veraltetes Bild wirkt dort schnell nachlässig. Plane deshalb, dein Foto überall gleichzeitig zu ersetzen, wenn du ein neues hast – so vermeidest du, dass Interessenten auf unterschiedlichen Kanälen unterschiedliche Versionen von dir sehen.</p>""",
      faq=[("Welcher Hintergrund passt für Immobilienmakler?", "Ein ruhiger Büro-Hintergrund für Website und Portale, Weiß oder Grau für Drucksachen. Wer nur ein Foto nutzen will, fährt mit neutralem Grau gut."),
           ("Sollte ein Makler auf dem Foto lächeln?", "Ja, in aller Regel. Ein freundliches Lächeln senkt die Hemmschwelle, dich zu kontaktieren."),
           ("Reicht ein KI-Foto für Exposés und Schilder?", "Für Exposés, Portale und Visitenkarten oft ja. Für große Drucke solltest du die Auflösung in der Endgröße prüfen.")],
@@ -171,7 +193,12 @@ dict(key="healthcare", kind="use", lang="de", path="/de/anwendungen/foto-arzt-pr
 <li><b>Einwilligung</b> aller abgebildeten Mitarbeitenden schriftlich einholen.</li>
 </ol>
 <h2>Wenn kein Fotograf in Sicht ist</h2>
-<p>Neue Kolleginnen kommen, Vertretungen wechseln, und ein Fototermin für alle lässt sich im Praxisalltag schwer organisieren. Mit Headshot Maker lässt sich aus einem Selfie ein Porträt im Studio-Look mit weißem oder neutralem Hintergrund erstellen. Beachte, dass die App ein Business-Outfit erzeugt – wenn eure Praxis bewusst in Berufskleidung auftritt, passt eher ein echtes Foto in Kittel oder Kasack.</p>""",
+<p>Neue Kolleginnen kommen, Vertretungen wechseln, und ein Fototermin für alle lässt sich im Praxisalltag schwer organisieren. Mit Headshot Maker lässt sich aus einem Selfie ein Porträt im Studio-Look mit weißem oder neutralem Hintergrund erstellen. Beachte, dass die App ein Business-Outfit erzeugt – wenn eure Praxis bewusst in Berufskleidung auftritt, passt eher ein echtes Foto in Kittel oder Kasack.</p>
+<h2>Datenschutz und Sensibilität</h2>
+<p>Gerade im Gesundheitsbereich sollten Fotos keine Rückschlüsse auf Patientinnen und Patienten zulassen. Bei echten Fotos in der Praxis also keine Akten, Bildschirme oder Behandlungssituationen im Hintergrund. Für die Teamseite reicht ein klares Porträt; Fotos aus dem Praxisalltag gehören, wenn überhaupt, in einen eigenen Bereich mit gesonderter Einwilligung.</p>
+<h2>Fotos regelmäßig prüfen</h2>
+<p>Patienten verlassen sich darauf, die Person auf dem Foto auch in der Sprechstunde zu treffen. Wenn Kolleginnen gehen oder neu dazukommen, sollte die Teamseite zeitnah angepasst werden. Ein kurzer Blick einmal im Quartal genügt meist, damit Website, Portalprofile und Aushänge zusammenpassen. Wer in mehreren Portalen gelistet ist, sollte überall dasselbe aktuelle Foto verwenden.</p>
+<p>Ein letzter Tipp: Nenne unter dem Foto neben Namen und Funktion auch Fachgebiet oder Schwerpunkt. Patienten, die eine bestimmte Behandlung suchen, finden so schneller die richtige Ansprechperson – und das Foto bekommt einen klaren Zusammenhang.</p>""",
      faq=[("Sollten Ärzte im Kittel fotografiert werden?", "Beides ist üblich. Kittel oder Kasack schaffen Wiedererkennung in der Praxis, Business-Kleidung wirkt auf Portalen oft neutraler. Wichtig ist ein einheitlicher Stil im Team."),
           ("Welcher Hintergrund passt zur Arztpraxis?", "Weiß wirkt hell und sauber, neutrales Grau etwas wärmer. Beide funktionieren gut auf Praxiswebsites und Portalen."),
           ("Wie sollte ich auf einem Praxisfoto schauen?", "Freundlich und zugewandt, mit leichtem Lächeln und direktem Blick in die Kamera.")],
@@ -205,7 +232,16 @@ dict(key="dating-profile", kind="use", lang="de", path="/de/anwendungen/dating-p
 <h2>Ehrlicher Hinweis zu KI-Fotos</h2>
 <p>Headshot Maker ist für professionelle Porträts gemacht und zeigt dich in Business-Kleidung mit Studio-Licht. Für Dating-Profile ist das eher ein ergänzendes Bild als der Kern deines Profils. Nutze es höchstens als eines von mehreren Fotos und kombiniere es mit echten Aufnahmen aus deinem Leben. Und: Ein Bild, das dich deutlich anders aussehen lässt als in Wirklichkeit, schadet beim Dating mehr als jedes unscharfe Handyfoto.</p>
 <h2>Kleine Tricks für bessere Handyfotos</h2>
-<p>Lass dich von einer Freundin oder einem Freund draußen im Schatten oder bei bedecktem Himmel fotografieren. Das Licht ist weich und schmeichelhaft. Nutz die Hauptkamera statt der Frontkamera und mach viele Bilder – das natürlichste entsteht meist zwischen zwei Posen.</p>""",
+<p>Lass dich von einer Freundin oder einem Freund draußen im Schatten oder bei bedecktem Himmel fotografieren. Das Licht ist weich und schmeichelhaft. Nutz die Hauptkamera statt der Frontkamera und mach viele Bilder – das natürlichste entsteht meist zwischen zwei Posen.</p>
+<h2>Reihenfolge der Fotos</h2>
+<ol class="checks">
+<li><b>Erstes Foto:</b> dein Gesicht, klar und freundlich, ohne Sonnenbrille.</li>
+<li><b>Zweites Foto:</b> Ganzkörper oder halbe Figur, damit man einen realistischen Eindruck bekommt.</li>
+<li><b>Weitere Fotos:</b> Hobbys, Reisen, Sport, Freunde – Situationen, die Gesprächsstoff liefern.</li>
+<li><b>Letztes Foto:</b> gern etwas Humorvolles oder Persönliches.</li>
+</ol>
+<p>Dating-Apps zeigen dein erstes Bild oft groß und den Rest erst nach einem Wischen. Deshalb lohnt sich die meiste Mühe beim ersten Foto. Teste ruhig, ob ein anderes erstes Bild zu mehr Gesprächen führt, und tausch Fotos aus, die älter sind als dein aktueller Look.</p>
+<p>Bitte außerdem eine ehrliche Freundin oder einen Freund um eine Meinung. Andere sehen oft sofort, auf welchem Foto du am natürlichsten wirkst – und welches eher gestellt aussieht.</p>""",
      faq=[("Ist ein professionelles Foto fürs Dating-Profil gut?", "Als erstes Bild kann ein klares Porträt helfen. Es sollte aber nicht zu förmlich wirken und von natürlichen Fotos ergänzt werden."),
           ("Wie viele Fotos sollte ein Dating-Profil haben?", "Mehrere: ein deutliches Gesichtsfoto, ein Ganzkörperfoto und ein paar Bilder, die deine Interessen zeigen."),
           ("Darf ich KI-Fotos für Dating-Apps nutzen?", "Nur, wenn sie dich realistisch zeigen. Ein Foto, das dir nicht ähnlich sieht, führt beim ersten Treffen zu Enttäuschung.")],
@@ -238,7 +274,15 @@ dict(key="business-card", kind="use", lang="de", path="/de/anwendungen/foto-visi
 <h2>Ein Bild für alle Kanäle</h2>
 <p>Verwende auf Visitenkarte, E-Mail-Signatur, LinkedIn, XING und Website möglichst dasselbe Foto. Das schafft Wiedererkennung: Wer deine Karte bekommt und dich später online sucht, weiß sofort, dass er richtig ist. Wenn du ein neues Foto brauchst, kannst du mit Headshot Maker aus einem Selfie ein Porträt mit weißem, schwarzem oder neutralem Hintergrund erstellen und anschließend in Fotos speichern.</p>
 <h2>Digitale Visitenkarten</h2>
-<p>Immer mehr Menschen teilen Kontaktdaten per QR-Code oder digitaler Karte. Dort wird dein Foto meist quadratisch oder rund angezeigt, ähnlich wie bei LinkedIn. Achte also darauf, dass dein Gesicht mittig sitzt, damit es in jedem Zuschnitt gut aussieht.</p>""",
+<p>Immer mehr Menschen teilen Kontaktdaten per QR-Code oder digitaler Karte. Dort wird dein Foto meist quadratisch oder rund angezeigt, ähnlich wie bei LinkedIn. Achte also darauf, dass dein Gesicht mittig sitzt, damit es in jedem Zuschnitt gut aussieht.</p>
+<h2>Datei für die Druckerei vorbereiten</h2>
+<ol class="checks">
+<li><b>Original sichern:</b> Speichere das Porträt in voller Größe und arbeite mit einer Kopie.</li>
+<li><b>Zuschnitt festlegen:</b> Schneide auf das Format zu, das im Kartenlayout vorgesehen ist, zum Beispiel quadratisch oder 3:4.</li>
+<li><b>Probedruck anfordern:</b> Gerade Hauttöne wirken gedruckt oft anders als auf dem Bildschirm.</li>
+<li><b>Gestaltung abstimmen:</b> Das Foto sollte nicht mit Logo oder Text konkurrieren. Gib ihm genug Weißraum.</li>
+</ol>
+<p>Wenn du unsicher bist, frag bei der Druckerei nach den Anforderungen an Bilddateien. Die meisten haben klare Vorgaben zu Auflösung, Beschnitt und Farbraum.</p>""",
      faq=[("Wie groß sollte ein Foto auf der Visitenkarte sein?", "Meist zwischen 2 und 3 cm. Wichtig ist ein enger Ausschnitt, damit dein Gesicht trotzdem gut erkennbar bleibt."),
           ("Welche Auflösung braucht ein Foto für den Druck?", "Für Drucksachen rechnet man meist mit 300 dpi in der Endgröße. Liefere lieber eine größere Datei an, als die Druckerei hochrechnen zu lassen."),
           ("Gehört ein Foto auf jede Visitenkarte?", "Nein. Es lohnt sich vor allem, wenn du als Person verkaufst, etwa in Beratung, Immobilien oder Versicherung.")],
@@ -273,7 +317,10 @@ dict(key="video-call", kind="use", lang="de", path="/de/anwendungen/profilbild-t
 <h2>Schnell ein passendes Foto erstellen</h2>
 <p>Ein Webcam-Screenshot wirkt meist flau und unscharf. Besser ist ein Selfie bei Tageslicht vor dem Fenster. Daraus erstellt Headshot Maker ein Porträt im Studio-Look; wähle für Avatare am besten Neutral oder White. Danach mit dem kostenlosen Zuschneide-Tool quadratisch zuschneiden und in jedem Tool hochladen.</p>
 <h2>Kurzer Hinweis für Firmenkonten</h2>
-<p>In manchen Unternehmen wird das Profilbild zentral über die IT oder das Mitarbeiterverzeichnis gesetzt. Frag nach, bevor du es selbst änderst – und schlag ruhig vor, dass alle Mitarbeitenden einen einheitlichen Stil nutzen.</p>""",
+<p>In manchen Unternehmen wird das Profilbild zentral über die IT oder das Mitarbeiterverzeichnis gesetzt. Frag nach, bevor du es selbst änderst – und schlag ruhig vor, dass alle Mitarbeitenden einen einheitlichen Stil nutzen.</p>
+<h2>Wenn die Kamera an ist</h2>
+<p>Dein Profilbild prägt den ersten Eindruck, aber im Meeting zählt das Live-Bild. Ein paar Grundregeln helfen: Stell den Laptop so hoch, dass die Kamera auf Augenhöhe ist, zum Beispiel mit ein paar Büchern darunter. Setz dich mit dem Gesicht zum Fenster statt mit dem Rücken. Achte darauf, dass hinter dir nichts Privates zu sehen ist, oder nutze die Weichzeichner-Funktion des Tools. Und schau beim Sprechen gelegentlich in die Kamera statt nur auf die Gesichter der anderen – so entsteht ein Gefühl von Blickkontakt.</p>
+<p>Je ähnlicher dein Live-Bild und dein Profilfoto sind, desto stimmiger wirkst du. Wer dich mal mit und mal ohne Kamera sieht, erkennt dich dann sofort.</p>""",
      faq=[("Welches Format braucht ein Profilbild für Teams oder Zoom?", "Ein quadratisches Bild, das rund angezeigt wird. Halte dein Gesicht mittig und groß im Bild."),
           ("Soll ich überall dasselbe Profilbild verwenden?", "Ja. Ein einheitliches Foto in Teams, Zoom, Slack, Google und LinkedIn macht dich leichter wiedererkennbar."),
           ("Welcher Hintergrund eignet sich für kleine Avatare?", "Ein einfarbiger, ruhiger Hintergrund wie Grau oder Weiß. Er sorgt für Kontrast und lenkt nicht ab.")],
@@ -308,7 +355,11 @@ dict(key="student-graduate", kind="use", lang="de", path="/de/anwendungen/bewerb
 </ol>
 <p>Wenn kein Fotostudio drin ist, kannst du mit Headshot Maker aus einem solchen Selfie ein Porträt mit weißem, neutralem oder Büro-Hintergrund machen. Wichtig ist, dass es dich realistisch zeigt – beim Vorstellungsgespräch soll man dich wiedererkennen.</p>
 <h2>Ein Foto für mehrere Zwecke</h2>
-<p>Nutze dasselbe Foto für Lebenslauf, LinkedIn, XING und Karrieremessen-Profile. Und denk daran: Für deinen Studierendenausweis, Reisepass oder ein Visum fürs Auslandssemester brauchst du ein echtes, unbearbeitetes Passbild – KI-Fotos sind dafür nicht zulässig.</p>""",
+<p>Nutze dasselbe Foto für Lebenslauf, LinkedIn, XING und Karrieremessen-Profile. Und denk daran: Für deinen Studierendenausweis, Reisepass oder ein Visum fürs Auslandssemester brauchst du ein echtes, unbearbeitetes Passbild – KI-Fotos sind dafür nicht zulässig.</p>
+<h2>Das Foto im Bewerbungsprozess</h2>
+<p>Bei Ausbildungsplätzen und Praktika bewerben sich oft viele Menschen mit ähnlichen Voraussetzungen. Unterlagen, die sorgfältig zusammengestellt sind, fallen positiv auf: ein einheitliches Layout, ein fehlerfreies Anschreiben und ein Foto, das zum Stil der Bewerbung passt. Achte darauf, dass dein Foto in Lebenslauf, Online-Formular und Netzwerkprofil identisch ist.</p>
+<h2>Karrieremessen und Hochschulportale</h2>
+<p>Viele Hochschulen und Karrieremessen bieten Portale, auf denen Unternehmen Profile von Studierenden durchsuchen. Auch dort lohnt sich ein klares Porträt statt eines Freizeitfotos. Manche Hochschulen bieten auf Messen zudem kostenlose Fotoaktionen an – eine gute Gelegenheit, wenn du ohnehin vor Ort bist.</p>""",
      faq=[("Brauche ich als Azubi ein Bewerbungsfoto?", "Pflicht ist es nicht, aber bei Ausbildungsbewerbungen in Deutschland nach wie vor sehr verbreitet. Ein gutes Foto wirkt sorgfältig."),
           ("Was ziehe ich als Student fürs Bewerbungsfoto an?", "Etwas, das eine Stufe schicker ist als das, was du am ersten Arbeitstag tragen würdest: einfarbig, gepflegt, ohne große Logos."),
           ("Kann ich ein Selfie als Bewerbungsfoto nutzen?", "Ein unbearbeitetes Selfie mit sichtbarem Arm eher nicht. Ein gut beleuchtetes Selfie kann aber die Grundlage für ein professionelles KI-Porträt sein.")],
@@ -348,7 +399,18 @@ dict(key="freelancer-portfolio", kind="use", lang="de", path="/de/anwendungen/pr
 <h2>Ohne Fotoshooting zum Profilbild</h2>
 <p>Gerade am Anfang der Selbstständigkeit ist das Budget knapp. Mit Headshot Maker bekommst du aus einem Selfie ein Porträt im Studio-Look und kannst verschiedene Hintergründe ausprobieren, bevor du dich festlegst. In der Headshot History siehst du alle Varianten mit Hintergrund und Datum nebeneinander.</p>
 <h2>Ehrlich bleiben</h2>
-<p>Kunden, die dich im Videocall oder vor Ort treffen, sollten dich sofort erkennen. Ein zu stark idealisiertes Bild schafft Misstrauen. Wähle lieber das Ergebnis, das dir am meisten ähnelt, nicht das schmeichelhafteste.</p>""",
+<p>Kunden, die dich im Videocall oder vor Ort treffen, sollten dich sofort erkennen. Ein zu stark idealisiertes Bild schafft Misstrauen. Wähle lieber das Ergebnis, das dir am meisten ähnelt, nicht das schmeichelhafteste.</p>
+<h2>Foto und Portfolio zusammen denken</h2>
+<p>Auf deiner Website steht dein Foto meist neben Arbeitsproben. Ein ruhiger Hintergrund sorgt dafür, dass beides nicht miteinander konkurriert. Bei sehr bunten Portfolios ist Grau oder Weiß oft besser, bei minimalistischen Designs darf das Porträt mehr Kontrast setzen. Platziere das Foto dort, wo Besucher entscheiden, ob sie dich kontaktieren – häufig im Bereich „Über mich“ oder direkt neben dem Kontaktformular.</p>
+<p>Auf Projektplattformen wird dein Profil oft als kleine Kachel in einer Liste angezeigt. Dort zählt vor allem, dass dein Gesicht groß und freundlich im Bild ist und du dich von anonymen Profilen abhebst.</p>
+<h2>Kleine Checkliste für dein Freelancer-Profil</h2>
+<ul>
+<li>Gesicht groß und mittig, auch als runder Avatar gut erkennbar</li>
+<li>Hintergrund passend zu deiner Website und deinen Markenfarben</li>
+<li>Kleidung passend zu den Kunden, die du ansprechen willst</li>
+<li>Überall dasselbe Hauptfoto, auch in der E-Mail-Signatur</li>
+<li>Foto höchstens zwei, drei Jahre alt</li>
+</ul>""",
      faq=[("Welches Profilbild eignet sich für Freelancer-Plattformen?", "Ein klares, quadratisches Porträt mit Kopf und Schultern, ruhigem Hintergrund und Blick in die Kamera."),
           ("Sollte ich auf jeder Plattform dasselbe Foto verwenden?", "Ja, ein einheitliches Hauptfoto stärkt deine Wiedererkennung. Für die eigene Website darf es zusätzlich Varianten geben."),
           ("Welcher Hintergrund passt für Kreative?", "Ein schwarzer oder dunkler Hintergrund wirkt ausdrucksstark. Wichtig ist, dass er zu deiner Marke passt.")],
@@ -383,7 +445,12 @@ dict(key="speaker-author", kind="use", lang="de", path="/de/anwendungen/autorenf
 <h2>Ein kleines Pressekit anlegen</h2>
 <p>Leg auf deiner Website einen Bereich an, in dem Veranstalter direkt herunterladen können: zwei, drei Fotos in hoher Auflösung, eine Kurzbio in zwei Längen und Hinweise zu den Bildrechten. Das spart E-Mails und sorgt dafür, dass überall ein aktuelles Foto erscheint statt eines alten Screenshots.</p>
 <h2>Wenn es schnell gehen muss</h2>
-<p>Eine Einladung kommt, das Programm geht morgen online, aber dein bestes Foto ist fünf Jahre alt? Mit Headshot Maker machst du aus einem Selfie ein aktuelles Porträt im Studio-Look. Für Buchumschläge und große Drucke empfiehlt sich trotzdem oft ein professionelles Shooting, weil Verlage eigene Anforderungen an Auflösung und Bildrechte haben.</p>""",
+<p>Eine Einladung kommt, das Programm geht morgen online, aber dein bestes Foto ist fünf Jahre alt? Mit Headshot Maker machst du aus einem Selfie ein aktuelles Porträt im Studio-Look. Für Buchumschläge und große Drucke empfiehlt sich trotzdem oft ein professionelles Shooting, weil Verlage eigene Anforderungen an Auflösung und Bildrechte haben.</p>
+<h2>Dateien richtig benennen und anbieten</h2>
+<p>Benenne die Dateien eindeutig, etwa mit Vor- und Nachname und Format, damit Organisatoren nicht raten müssen. Biete eine Variante mit hoher Auflösung für Druck und eine kleinere für Web an. Ergänze im Pressebereich, wie der Bildnachweis lauten soll – Redaktionen müssen das angeben, und eine klare Vorgabe verhindert falsche oder fehlende Angaben.</p>
+<p>Aktualisiere das Pressekit, sobald du ein neues Foto hast, und bitte Veranstalter, bei wiederkehrenden Events das neue Bild zu nutzen. So vermeidest du, dass Jahre alte Fotos weiter im Umlauf bleiben.</p>
+<h2>Auf der Bühne wiedererkannt werden</h2>
+<p>Das Publikum sieht dein Foto im Programm und dich wenig später auf der Bühne. Je näher beides beieinanderliegt – Frisur, Brille, Stil –, desto leichter fällt der Bezug. Viele Speaker tragen beim Auftritt bewusst ähnliche Farben wie auf ihrem Pressefoto, um einen wiedererkennbaren Look aufzubauen.</p>""",
      faq=[("Welche Fotos sollte ein Speaker bereithalten?", "Mindestens ein quadratisches und ein hochformatiges Porträt in hoher Auflösung, dazu Angaben zu den Bildrechten."),
           ("Muss ein Autorenfoto professionell sein?", "Es sollte scharf, gut ausgeleuchtet und aktuell sein. Für Buchumschläge haben Verlage oft eigene Vorgaben."),
           ("Welcher Hintergrund eignet sich für Speaker-Fotos?", "Einfarbige Hintergründe wie Schwarz, Weiß oder Grau lassen sich von Veranstaltern am leichtesten in Layouts einbinden.")],
@@ -418,7 +485,16 @@ dict(key="white-background", kind="bg", lang="de", path="/de/hintergruende/bewer
 <h2>Weißer Hintergrund und Passbild – nicht verwechseln</h2>
 <p>Auch biometrische Passbilder haben einen hellen, einfarbigen Hintergrund. Das heißt aber nicht, dass ein Bewerbungsfoto mit weißem Hintergrund als Passbild taugt. Für Reisepass und Personalausweis gelten strenge Vorgaben zu Ausdruck, Kopfgröße und Bearbeitung, und KI-generierte Bilder sind dafür nicht zulässig. Umgekehrt wirkt ein Passbild im Lebenslauf meist zu steif.</p>
 <h2>Selbst ausprobieren</h2>
-<p>In der App wählst du einfach White als Hintergrund und tippst auf „Create Headshot“. Vergleiche das Ergebnis direkt mit Neutral: So siehst du, welcher Hintergrund zu deinen Haaren, deinem Hautton und deinem geplanten Einsatz besser passt.</p>""",
+<p>In der App wählst du einfach White als Hintergrund und tippst auf „Create Headshot“. Vergleiche das Ergebnis direkt mit Neutral: So siehst du, welcher Hintergrund zu deinen Haaren, deinem Hautton und deinem geplanten Einsatz besser passt.</p>
+<h2>Typische Fehler vermeiden</h2>
+<ul>
+<li><b>Graue Schatten an der Wand:</b> Bei selbst gemachten Fotos vor einer weißen Wand entstehen schnell Schatten hinter dem Kopf. Mehr Abstand zur Wand hilft.</li>
+<li><b>Überstrahlte Ränder:</b> Zu viel Licht auf dem Hintergrund frisst Haare und Schultern an.</li>
+<li><b>Gelbstich:</b> Weiße Wände unter Glühbirnenlicht wirken gelblich und schmutzig.</li>
+</ul>
+<p>Bei einem generierten Hintergrund fallen diese Probleme weg, weil die Fläche gleichmäßig ist. Achte dann vor allem darauf, dass die Kontur deiner Haare natürlich wirkt.</p>
+<h2>Für wen Weiß die erste Wahl ist</h2>
+<p>Wenn du einen klassischen Lebenslauf mit weißer Seite verwendest, dich in einer eher konservativen Branche bewirbst oder dein Foto häufig auf Drucksachen erscheint, ist Weiß meist die beste Entscheidung. Für Kreative oder Profile mit dunklem Design lohnt sich ein Blick auf Grau oder Schwarz.</p>""",
      faq=[("Ist ein weißer Hintergrund fürs Bewerbungsfoto gut?", "Ja, er ist der Klassiker. Er wirkt sauber, sachlich und fügt sich gut in einen Lebenslauf mit weißem Seitenhintergrund ein."),
           ("Welche Kleidung passt zu weißem Hintergrund?", "Dunkle oder mittlere, einfarbige Töne wie Navy, Anthrazit oder Petrol. Ganz weiße Kleidung verschwimmt mit dem Hintergrund."),
           ("Kann ich ein Foto mit weißem Hintergrund als Passbild verwenden?", "Nein. Biometrische Passbilder haben eigene strenge Vorgaben, und KI-generierte Bilder sind für amtliche Dokumente nicht zulässig.")],
@@ -454,7 +530,15 @@ dict(key="black-background", kind="bg", lang="de", path="/de/hintergruende/schwa
 <h2>Schwarz in Layouts einsetzen</h2>
 <p>Auf weißen Seiten bildet ein schwarzes Porträt einen klaren Block. Das kann sehr gut aussehen, etwa in einem modernen Lebenslauf-Design mit dunkler Seitenleiste oder auf einer Speaker-Seite. Auf bunten Layouts kann der harte Kontrast dagegen unruhig wirken. Probier vorher aus, wie das Foto in der Umgebung aussieht, in der es erscheinen soll.</p>
 <h2>Ausprobieren ohne Risiko</h2>
-<p>Mit Headshot Maker kannst du aus demselben Selfie eine Version mit Black und eine mit Neutral oder White erstellen und beide nebeneinanderlegen. Oft zeigt erst der direkte Vergleich, ob Schwarz zu dir und deinem Einsatz passt.</p>""",
+<p>Mit Headshot Maker kannst du aus demselben Selfie eine Version mit Black und eine mit Neutral oder White erstellen und beide nebeneinanderlegen. Oft zeigt erst der direkte Vergleich, ob Schwarz zu dir und deinem Einsatz passt.</p>
+<h2>Typische Fehler vor Schwarz</h2>
+<ul>
+<li><b>Zu dunkles Gesicht:</b> Vor viel Schwarz belichtet die Handykamera manchmal zu hell oder zu dunkel. Prüf, ob Hautton und Augen natürlich aussehen.</li>
+<li><b>Verlorene Haare:</b> Bei dunklen Haaren ohne Lichtkante verschwindet die Frisur.</li>
+<li><b>Zu viel Kontrast im Druck:</b> Große schwarze Flächen können auf manchen Papieren fleckig wirken.</li>
+</ul>
+<h2>Schwarz und Markenauftritt</h2>
+<p>Ein schwarzes Porträt kann zum Erkennungszeichen werden, wenn du es konsequent auf Website, Speaker-Profil und Social Media einsetzt. Kombiniert mit einer kräftigen Akzentfarbe in Logo oder Typografie entsteht ein starker, wiedererkennbarer Auftritt. Wichtig ist nur, dass das Bild zu deinem Angebot passt: Wer Ruhe und Sicherheit vermitteln will, ist mit einem hellen Hintergrund oft besser beraten.</p>""",
      faq=[("Ist ein schwarzer Hintergrund fürs Bewerbungsfoto geeignet?", "In Kreativberufen oder für Führungspositionen kann er passen. In klassischen Branchen wirkt er oft zu dramatisch; dort sind Weiß oder Grau sicherer."),
           ("Welche Kleidung passt zu schwarzem Hintergrund?", "Ein helles Hemd oder eine helle Bluse, gern unter einem dunklen Sakko. So hebt sich dein Gesicht gut ab."),
           ("Wirkt ein schwarzer Hintergrund unfreundlich?", "Er kann ernst wirken. Ein offener, freundlicher Ausdruck gleicht das aus.")],
@@ -495,7 +579,12 @@ dict(key="neutral-background", kind="bg", lang="de", path="/de/hintergruende/gra
 </table></div>
 <p>Wenn du nur ein Foto für alles brauchst, ist Grau meist die sicherere Wahl.</p>
 <h2>Neutral in der App</h2>
-<p>In Headshot Maker heißt dieser Stil Neutral. Das Beispiel auf dieser Seite zeigt, wie aus einem spontanen Selfie ein ruhiges Porträt mit grauem Hintergrund wird. Speicher das Ergebnis mit „Save to Photos“ und schneide es danach mit dem kostenlosen Tool aufs gewünschte Format zu.</p>""",
+<p>In Headshot Maker heißt dieser Stil Neutral. Das Beispiel auf dieser Seite zeigt, wie aus einem spontanen Selfie ein ruhiges Porträt mit grauem Hintergrund wird. Speicher das Ergebnis mit „Save to Photos“ und schneide es danach mit dem kostenlosen Tool aufs gewünschte Format zu.</p>
+<h2>Grau für ganze Teams</h2>
+<p>Wenn mehrere Personen mit unterschiedlichem Hautton, Haarfarbe und Kleidungsstil auf einer Seite nebeneinanderstehen, gleicht ein grauer Hintergrund die Unterschiede am besten aus. Weiß betont helle Haare weniger, Schwarz verschluckt dunkle Kleidung. Grau bietet allen genug Kontrast. Deshalb ist er bei Teamseiten so beliebt.</p>
+<p>Auch für den dunklen Modus von Apps und Websites ist Grau praktisch: Das Bild wirkt dort nicht wie ein greller weißer Block, und in der hellen Ansicht verschwindet es nicht im Seitenhintergrund.</p>
+<h2>Wann Grau nicht die beste Wahl ist</h2>
+<p>Wenn deine Website selbst stark grau gestaltet ist, kann ein graues Porträt darin untergehen. Auch wer bewusst auffallen will, etwa als Designerin oder Speaker, wählt oft lieber Schwarz. Für Drucksachen mit weißem Papier wirkt ein weißer Hintergrund manchmal eleganter, weil das Porträt dann freigestellt erscheint.</p>""",
      faq=[("Welche Farbe sollte der Hintergrund beim Bewerbungsfoto haben?", "Weiß, Hellgrau oder neutrales Grau sind die üblichsten Varianten. Grau ist besonders vielseitig und hebt helle Haare und Kleidung gut ab."),
           ("Ist ein grauer Hintergrund für LinkedIn gut?", "Ja. Er sorgt in hellen und dunklen Ansichten für Kontrast und lenkt nicht von deinem Gesicht ab."),
           ("Welche Kleidung passt zu grauem Hintergrund?", "Fast jede einfarbige Kleidung, außer Grau in einem ähnlichen Ton. Navy, Schwarz, Weiß und kräftige Farben wirken gut.")],
@@ -530,7 +619,17 @@ dict(key="office-background", kind="bg", lang="de", path="/de/hintergruende/buer
 <h2>Echtes Büro oder generierter Hintergrund?</h2>
 <p>Ein Foto im eigenen Büro ist authentisch, braucht aber gutes Licht, eine passende Ecke und jemanden, der fotografiert. Ein generierter Büro-Hintergrund ist schneller und lässt sich für ein ganzes Team gleich halten, zeigt aber nicht euer echtes Büro. Für Recruiting-Seiten, auf denen Bewerber sehen wollen, wo sie arbeiten würden, ist ein echtes Foto der Räume zusätzlich sinnvoll.</p>
 <h2>Office in der App</h2>
-<p>In Headshot Maker wählst du den Stil Office und tippst auf „Create Headshot“. Das Ergebnis zeigt dich in Business-Kleidung vor einem unscharfen Büro. Wenn du unsicher bist, erstelle aus demselben Selfie zusätzlich eine Version mit Neutral und vergleiche beide in der Headshot History.</p>""",
+<p>In Headshot Maker wählst du den Stil Office und tippst auf „Create Headshot“. Das Ergebnis zeigt dich in Business-Kleidung vor einem unscharfen Büro. Wenn du unsicher bist, erstelle aus demselben Selfie zusätzlich eine Version mit Neutral und vergleiche beide in der Headshot History.</p>
+<h2>Kurzer Vergleich mit anderen Hintergründen</h2>
+<div class="table-scroll"><table>
+<tr><th>Hintergrund</th><th>Wirkung</th><th>Gut für</th></tr>
+<tr><td>Office</td><td>modern, nahbar, mit Kontext</td><td>LinkedIn, Beratung, Teamseiten</td></tr>
+<tr><td>Neutral</td><td>ruhig, vielseitig</td><td>fast alles</td></tr>
+<tr><td>White</td><td>klar, klassisch</td><td>Bewerbungsfoto, Druck</td></tr>
+<tr><td>Black</td><td>markant, edel</td><td>Kreative, Speaker</td></tr>
+</table></div>
+<h2>Büro-Hintergrund und Bewerbung</h2>
+<p>Wer sich in einer modernen Branche bewirbt, etwa in IT, Marketing oder Beratung, kann mit einem Büro-Hintergrund zeigen, dass er sich im Arbeitsumfeld sieht. Achte darauf, dass das Foto trotzdem klar als Porträt erkennbar ist und der Hintergrund nicht wie ein Schnappschuss aus dem Großraumbüro wirkt. Für klassische Arbeitgeber bleibt ein einfarbiger Hintergrund die sicherere Wahl.</p>""",
      faq=[("Ist ein Büro-Hintergrund fürs Bewerbungsfoto erlaubt?", "Ja, es gibt keine feste Regel. Bei konservativen Arbeitgebern ist ein einfarbiger Hintergrund aber üblicher."),
           ("Wann ist ein Büro-Hintergrund besser als ein Studio-Hintergrund?", "Für LinkedIn, XING, Teamseiten und Beratungsberufe, wenn du professionell und gleichzeitig nahbar wirken willst."),
           ("Wie unscharf sollte der Hintergrund sein?", "So unscharf, dass man ein Büro erkennt, aber keine Details. Das Gesicht muss klar im Vordergrund stehen.")],
@@ -573,7 +672,9 @@ dict(key="what-to-wear", kind="tip", lang="de", path="/de/ratgeber/was-anziehen-
 <h2>Und bei einem KI-Porträt?</h2>
 <p>Headshot Maker zeigt dich im Ergebnis in Business-Kleidung, typischerweise mit dunklem Blazer und hellem Hemd. Was du beim Selfie trägst, spielt deshalb eine geringere Rolle als bei einem klassischen Foto. Trotzdem gilt: Ein Oberteil mit klarem Halsausschnitt und ohne auffälligen Aufdruck macht es der KI leichter. Wichtiger sind Licht, Schärfe und ein freier Blick auf dein Gesicht.</p>
 <h2>Kurz-Check vor dem Foto</h2>
-<p>Steh vor den Spiegel und frag dich: Würde ich so zu einem Vorstellungsgespräch bei diesem Arbeitgeber gehen? Wenn ja, bist du richtig angezogen.</p>""",
+<p>Steh vor den Spiegel und frag dich: Würde ich so zu einem Vorstellungsgespräch bei diesem Arbeitgeber gehen? Wenn ja, bist du richtig angezogen.</p>
+<h2>Für den Online-Einsatz</h2>
+<p>Viele Bewerbungsfotos werden heute vor allem am Bildschirm gesehen: im PDF, im Bewerberportal oder als LinkedIn-Profilbild. Dort wirken klare Farbflächen besser als feine Strukturen, und starke Kontraste zwischen Kleidung und Haut fallen mehr auf als im Druck. Ein Oberteil mit sichtbarem Kragen oder einer sauberen Ausschnittkante gibt dem kleinen Bild Struktur. Wenn du unsicher bist, mach zwei Testfotos in unterschiedlichen Oberteilen und vergleiche sie in kleiner Größe auf dem Handy.</p>""",
      faq=[("Welche Farbe sollte man beim Bewerbungsfoto tragen?", "Gedeckte, einfarbige Töne wie Navy, Anthrazit, Dunkelgrün oder Bordeaux. Wichtig ist der Kontrast zum Hintergrund."),
           ("Muss man beim Bewerbungsfoto einen Anzug tragen?", "Nur in klassischen Branchen wie Bank, Recht oder Beratung ist ein Sakko üblich. In IT, Start-ups oder Kreativberufen reicht ein gepflegtes Hemd oder ein feiner Pullover."),
           ("Soll ich meine Brille auf dem Bewerbungsfoto tragen?", "Ja, wenn du sie im Alltag trägst. Achte darauf, dass sich kein Licht in den Gläsern spiegelt."),
@@ -613,7 +714,16 @@ dict(key="selfie-for-ai-headshot", kind="tip", lang="de", path="/de/ratgeber/sel
 <h2>Brille: ja oder nein?</h2>
 <p>Wenn du im Alltag eine Brille trägst und auf dem Porträt damit erkannt werden willst, behalte sie auf. Neige den Kopf leicht nach unten oder dreh dich ein wenig, damit sich das Fenster nicht in den Gläsern spiegelt.</p>
 <h2>Vom Selfie zum Porträt</h2>
-<p>In Headshot Maker fügst du das Selfie hinzu, wählst einen Hintergrund wie White, Black, Neutral oder Office und tippst auf „Create Headshot“. Wenn das Ergebnis dir nicht ähnlich genug sieht, liegt es meist am Ausgangsfoto: Probier ein anderes Selfie mit besserem Licht. Das Beispiel auf dieser Seite stammt übrigens von einem ganz normalen Schnappschuss zu Hause.</p>""",
+<p>In Headshot Maker fügst du das Selfie hinzu, wählst einen Hintergrund wie White, Black, Neutral oder Office und tippst auf „Create Headshot“. Wenn das Ergebnis dir nicht ähnlich genug sieht, liegt es meist am Ausgangsfoto: Probier ein anderes Selfie mit besserem Licht. Das Beispiel auf dieser Seite stammt übrigens von einem ganz normalen Schnappschuss zu Hause.</p>
+<h2>Kurz-Checkliste vor dem Hochladen</h2>
+<ul>
+<li>Ist das Gesicht scharf, vor allem die Augen?</li>
+<li>Sind beide Gesichtshälften etwa gleich hell?</li>
+<li>Sind Stirn, Augen und Mund frei sichtbar?</li>
+<li>Ist das Foto unbearbeitet, ohne Filter?</li>
+<li>Sieht es aus wie du heute?</li>
+</ul>
+<p>Tipp zum Schluss: Mach das Selfie nicht in Eile. Zehn Fotos in Ruhe am Fenster bringen mehr als ein schneller Schnappschuss im Flur.</p>""",
      faq=[("Welches Foto eignet sich für ein KI-Bewerbungsfoto?", "Ein scharfes Foto von vorn bei gleichmäßigem Tageslicht, auf dem nichts dein Gesicht verdeckt und Kopf und Schultern zu sehen sind."),
           ("Kann ich ein Selfie mit Brille hochladen?", "Ja, wenn du die Brille auch im Alltag trägst. Achte darauf, dass sich kein Licht in den Gläsern spiegelt."),
           ("Warum sieht mir das KI-Porträt nicht ähnlich?", "Häufig liegt es am Ausgangsfoto: schlechtes Licht, Filter, Verzerrung oder verdeckte Gesichtspartien. Ein klareres Selfie hilft meist."),
@@ -651,7 +761,9 @@ dict(key="lighting", kind="tip", lang="de", path="/de/ratgeber/licht-fuer-portra
 <h2>Licht und KI-Porträts</h2>
 <p>Auch wenn eine KI das Ergebnis mit Studio-Licht darstellt, braucht sie ein gut beleuchtetes Ausgangsfoto. Bei Dunkelheit oder harten Schatten fehlen Details, die für ein realistisches Ergebnis wichtig sind. Ein Selfie am Fenster ist deshalb die beste Grundlage für Headshot Maker.</p>
 <h2>Schnelltest</h2>
-<p>Mach ein Testfoto und schau auf deine Augen: Siehst du einen kleinen hellen Lichtpunkt darin? Dann kommt genug Licht von vorn. Sind beide Gesichtshälften ähnlich hell und siehst du keine harten Kanten unter Nase und Kinn, ist das Licht gut.</p>""",
+<p>Mach ein Testfoto und schau auf deine Augen: Siehst du einen kleinen hellen Lichtpunkt darin? Dann kommt genug Licht von vorn. Sind beide Gesichtshälften ähnlich hell und siehst du keine harten Kanten unter Nase und Kinn, ist das Licht gut.</p>
+<h2>Farbe des Lichts</h2>
+<p>Tageslicht ist leicht bläulich, Glühbirnen sind warm-gelb, manche LED-Lampen grünlich. Wenn mehrere Lichtquellen gleichzeitig auf dein Gesicht fallen, entstehen Farbflecken, die sich später kaum korrigieren lassen. Nutze deshalb möglichst nur eine Lichtart – am besten Tageslicht – und schalte alle anderen Lampen im Raum aus. Auch farbige Wände können ihre Farbe auf dein Gesicht werfen: Eine knallgrüne Wand neben dir gibt der Haut einen grünlichen Schimmer.</p>""",
      faq=[("Welches Licht ist am besten für Porträtfotos?", "Weiches Tageslicht von einem Fenster ohne direkte Sonne. Stell dich mit dem Gesicht zum Fenster."),
           ("Wie vermeide ich Schatten im Gesicht?", "Deckenlicht ausschalten, frontal zum Fenster stehen und die Schattenseite mit einer hellen Fläche wie einem weißen Blatt aufhellen."),
           ("Brauche ich ein Ringlicht für ein gutes Profilbild?", "Nein. Ein Fenster reicht meistens. Ein Ringlicht hilft nur, wenn kein gutes Tageslicht verfügbar ist.")],
@@ -694,7 +806,14 @@ dict(key="poses-expressions", kind="tip", lang="de", path="/de/ratgeber/posen-ge
 <tr><td>Medizin, Therapie</td><td>warm und zugewandt</td></tr>
 </table></div>
 <h2>Für ein KI-Porträt</h2>
-<p>Der Ausdruck auf deinem Selfie bestimmt, wie du im Ergebnis wirkst. Headshot Maker setzt dich zwar in Studio-Licht und Business-Kleidung, dein Lächeln kommt aber von dir. Mach also ruhig zehn Selfies und wähle das, auf dem deine Augen mitlächeln.</p>""",
+<p>Der Ausdruck auf deinem Selfie bestimmt, wie du im Ergebnis wirkst. Headshot Maker setzt dich zwar in Studio-Licht und Business-Kleidung, dein Lächeln kommt aber von dir. Mach also ruhig zehn Selfies und wähle das, auf dem deine Augen mitlächeln.</p>
+<h2>Häufige Fehler</h2>
+<ul>
+<li><b>Hochgezogene Schultern:</b> Wirkt angespannt. Vor dem Foto einmal kräftig mit den Schultern kreisen.</li>
+<li><b>Kinn zu hoch:</b> Wirkt arrogant und zeigt die Nasenlöcher.</li>
+<li><b>Aufgerissene Augen:</b> Wirkt erschrocken. Lieber leicht entspannte Lider.</li>
+</ul>
+<p>Und das Wichtigste zum Schluss: Nimm dir Zeit. Die besten Fotos entstehen selten im ersten Versuch, sondern nach ein paar Minuten, wenn die Anspannung nachlässt. Plane also lieber eine Viertelstunde ein als zwei Minuten zwischen Tür und Angel.</p>""",
      faq=[("Soll man auf dem Bewerbungsfoto lächeln?", "In den meisten Branchen ja. Ein leichtes, natürliches Lächeln wirkt freundlich und kompetent zugleich."),
           ("Wie wirke ich auf Fotos weniger verkrampft?", "Ausatmen, Schultern fallen lassen, an jemanden denken, den du magst, und viele Fotos hintereinander machen."),
           ("Frontal oder schräg aufs Bewerbungsfoto?", "Leicht schräg mit dem Körper und dem Gesicht zur Kamera wirkt meist natürlicher als ganz frontal.")],
@@ -740,7 +859,15 @@ dict(key="ai-vs-photographer", kind="tip", lang="de", path="/de/ratgeber/ki-bewe
 <h2>Fürs Passbild gilt: kein KI-Foto</h2>
 <p>Für Reisepass, Personalausweis, Führerschein oder Visum brauchst du ein biometrisches Passbild, das den amtlichen Vorgaben entspricht. KI-generierte oder stark bearbeitete Bilder werden dafür nicht akzeptiert. Das gilt unabhängig davon, wie realistisch sie aussehen.</p>
 <h2>Fazit</h2>
-<p>Für Profile, Bewerbungen und Teamseiten ist ein KI-Porträt eine praktische, schnelle Lösung. Mit Headshot Maker kannst du es ausprobieren und das Ergebnis mit deinem bisherigen Foto vergleichen. Für repräsentative Großformate und amtliche Fotos bleibt der Gang zum Fotografen der richtige Weg.</p>""",
+<p>Für Profile, Bewerbungen und Teamseiten ist ein KI-Porträt eine praktische, schnelle Lösung. Mit Headshot Maker kannst du es ausprobieren und das Ergebnis mit deinem bisherigen Foto vergleichen. Für repräsentative Großformate und amtliche Fotos bleibt der Gang zum Fotografen der richtige Weg.</p>
+<h2>Eine Kombination ist auch möglich</h2>
+<p>Viele nutzen beide Wege: ein professionelles Shooting alle paar Jahre für Presse, Website und repräsentative Zwecke – und KI-Porträts, um zwischendurch schnell ein aktuelles Profilbild zu haben oder neue Teammitglieder einzubinden.</p>
+<h2>Worauf du bei KI-Apps achten solltest</h2>
+<ul>
+<li>Vergleiche das Ergebnis mit einem echten Foto von dir: Stimmen Gesichtsform, Augen und Haare?</li>
+<li>Wähle lieber ein natürlicheres als ein perfekteres Ergebnis.</li>
+<li>Nutze das Bild dort, wo es hingehört: Profile, Bewerbungen, Websites – nicht für amtliche Dokumente.</li>
+</ul>""",
      faq=[("Ist ein KI-Bewerbungsfoto so gut wie ein Foto vom Fotografen?", "Für Profile und Bewerbungen kann es überzeugend sein, wenn das Ausgangsfoto gut ist. Ein Fotograf bietet dafür Beratung, eigene Kleidung und volle Kontrolle."),
           ("Merken Personaler, dass ein Foto KI-generiert ist?", "Das hängt vom Ergebnis ab. Entscheidend ist, dass das Foto dir realistisch ähnelt, damit beim Kennenlernen kein Bruch entsteht."),
           ("Kann ich ein KI-Foto für den Personalausweis nutzen?", "Nein. Für Ausweis, Pass und Visum sind nur echte, unbearbeitete biometrische Passbilder zulässig.")],
@@ -783,7 +910,9 @@ dict(key="cv-photo-by-country", kind="tip", lang="de", path="/de/ratgeber/bewerb
 <h2>Wenn ein Foto erwartet wird</h2>
 <p>Dann sollte es professionell sein: Kopf und Schultern, ruhiger Hintergrund, passende Kleidung, freundlicher Ausdruck. Mit Headshot Maker kannst du aus einem Selfie ein solches Porträt erstellen und es für Lebenslauf und LinkedIn nutzen.</p>
 <h2>Nicht verwechseln: Visum und Arbeitserlaubnis</h2>
-<p>Für Visumsanträge, Aufenthaltstitel oder Arbeitserlaubnisse im Ausland brauchst du oft Passbilder nach den Vorgaben des jeweiligen Landes – mit eigenen Maßen und Hintergrundfarben. KI-generierte Bilder sind dafür nicht zulässig. Informier dich bei der zuständigen Botschaft oder Behörde.</p>""",
+<p>Für Visumsanträge, Aufenthaltstitel oder Arbeitserlaubnisse im Ausland brauchst du oft Passbilder nach den Vorgaben des jeweiligen Landes – mit eigenen Maßen und Hintergrundfarben. KI-generierte Bilder sind dafür nicht zulässig. Informier dich bei der zuständigen Botschaft oder Behörde.</p>
+<h2>Mehrsprachige Bewerbungen</h2>
+<p>Wenn du dieselben Unterlagen in mehreren Ländern verwendest, leg dir zwei Versionen deines Lebenslaufs an: eine mit Foto für Länder wie Deutschland, Österreich oder Spanien und eine ohne Foto für englischsprachige Märkte. So musst du nicht jedes Mal das Layout umbauen.</p>""",
      faq=[("Gehört ein Foto in einen englischen Lebenslauf?", "Für die USA, Kanada, Großbritannien und Irland in der Regel nicht. Ein gutes LinkedIn-Profilbild ist dort aber wichtig."),
           ("Ist ein Bewerbungsfoto in Österreich und der Schweiz üblich?", "Ja, die Praxis ähnelt der deutschen. Ein professionelles Foto im Lebenslauf ist weit verbreitet."),
           ("Was tun, wenn ich unsicher bin?", "Folge der Stellenanzeige oder dem Bewerbungsportal. Fehlen Hinweise, orientiere dich an typischen Lebensläufen im Zielland."),
@@ -820,7 +949,11 @@ dict(key="headshot-vs-portrait", kind="tip", lang="de", path="/de/ratgeber/heads
 <li><b>Pass, Ausweis, Visum:</b> weder noch – ein biometrisches Passbild nach amtlichen Vorgaben.</li>
 </ol>
 <h2>Headshots aus dem Selfie</h2>
-<p>Headshot Maker erstellt, wie der Name sagt, Headshots: Kopf und Schultern in Business-Kleidung mit Studio-Licht und einem Hintergrund deiner Wahl. Für Bewerbungsfotos und Profilbilder ist das genau das passende Format. Für Porträts mit Umgebung, Bewegung oder bestimmter Kleidung bleibt eine klassische Fotosession der bessere Weg.</p>""",
+<p>Headshot Maker erstellt, wie der Name sagt, Headshots: Kopf und Schultern in Business-Kleidung mit Studio-Licht und einem Hintergrund deiner Wahl. Für Bewerbungsfotos und Profilbilder ist das genau das passende Format. Für Porträts mit Umgebung, Bewegung oder bestimmter Kleidung bleibt eine klassische Fotosession der bessere Weg.</p>
+<h2>Begriffe im deutschen Alltag</h2>
+<p>Im deutschen Sprachgebrauch werden „Porträtfoto“, „Business-Porträt“, „Bewerbungsfoto“ und „Headshot“ oft synonym verwendet. Wenn du einen Fotografen buchst oder eine App nutzt, lohnt es sich daher nachzufragen, welcher Ausschnitt gemeint ist: Kopf und Schultern, halbe Figur oder mehr. Für Profilbilder und Lebensläufe ist der enge Ausschnitt fast immer die bessere Wahl, weil das Bild klein angezeigt wird.</p>
+<h2>Gemeinsamkeiten</h2>
+<p>Ob Headshot oder Porträt: Gutes Licht, Schärfe auf den Augen und ein natürlicher Ausdruck machen jedes Bild besser. Wer diese Grundlagen beherrscht, bekommt in beiden Kategorien überzeugende Ergebnisse – egal, ob mit Studio, Handy oder KI.</p>""",
      faq=[("Was ist ein Headshot?", "Ein eng geschnittenes Foto von Kopf und Schultern mit ruhigem Hintergrund, das vor allem der Wiedererkennung dient – etwa für Bewerbung und LinkedIn."),
           ("Ist ein Bewerbungsfoto ein Headshot?", "Im Grunde ja. Das klassische Bewerbungsfoto zeigt Kopf und Schultern vor ruhigem Hintergrund, mit freundlichem Blick in die Kamera."),
           ("Ist ein Headshot dasselbe wie ein Passbild?", "Nein. Passbilder folgen strengen amtlichen Vorgaben und dürfen nicht bearbeitet oder KI-generiert sein. Ein Headshot ist freier gestaltet.")],
